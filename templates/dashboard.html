@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | Northstar</title>
+    <style>
+        body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: #18202a; background: #f7f5f0; font-family: Georgia, "Times New Roman", serif; }
+        section { width: min(560px, calc(100% - 48px)); padding: 48px; border: 1px solid #e1ddd4; background: #fffdf9; box-shadow: 0 24px 70px rgba(35, 42, 48, .1); }
+        h1 { margin: 0 0 12px; font-size: 42px; font-weight: 400; }
+        p { color: #66717d; font: 15px/1.6 Arial, sans-serif; }
+        a { display: inline-block; margin-top: 22px; color: #ad3d25; font: 700 13px Arial, sans-serif; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Hello, {{ username }}.</h1>
+        <p>You are signed in to your Northstar workspace.</p>
+        <a href="{{ url_for('logout') }}">Log out</a>
+    </section>
+</body>
+</html>
